@@ -29,23 +29,23 @@ For windows, see [windows docs](./windows.md#conda)
 ## Building for each platform
 
 All other dependency installation is discussed in each platform page:
-* [Linux](https://github.com/mozilla-mobile/mozilla-vpn-client/blob/main/docs/dev-setup/linux.md)
+* [Linux](./linux.md)
    * Build on Linux
    * Develop in VS Code
-* [Windows](https://github.com/mozilla-mobile/mozilla-vpn-client/blob/main/docs/dev-setup/windows.md)
+* [Windows](./windows.md)
    * Build on Windows
    * Develop in Visual Studio
-* [Mac](https://github.com/mozilla-mobile/mozilla-vpn-client/blob/main/docs/dev-setup/macos.md)
+* [Mac](./macos.md)
    * Build on Mac
    * Develop in VS Code or Xcode
-* [Android](https://github.com/mozilla-mobile/mozilla-vpn-client/blob/main/docs/dev-setup/android.md)
+* [Android](./android.md)
    * Build on Linux, Mac, or Windows
    * Develop in VS Code
-* [iOS](https://github.com/mozilla-mobile/mozilla-vpn-client/blob/main/docs/dev-setup/ios.md)
+* [iOS](./ios.md)
    * Build on Mac
    * Develop in VS Code or Xcode
    * Xcode required to build
-* [wasm](https://github.com/mozilla-mobile/mozilla-vpn-client/blob/main/docs/dev-setup/wasm.md)
+* [wasm](./wasm.md)
 
 Before submitting a Pull Request, please, install the clang format pre-commit hook: `./scripts/git-pre-commit-format install`. See [here](/README.md#pre-commit-formatting-hook) for more details.
 
